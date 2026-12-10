@@ -49,7 +49,7 @@
 }
 
 @utility home-page__piece-name {
-	@apply justify-self-start font-mono text-sm text-ai underline decoration-ai/30 underline-offset-4 transition-colors hover:decoration-aka dark:text-shira dark:decoration-shira/30 dark:hover:decoration-aka;
+	@apply justify-self-start font-mono text-sm text-ai underline decoration-ai/30 underline-offset-4 transition-colors hover:decoration-aizome dark:text-shira dark:decoration-shira/30 dark:hover:decoration-aizome;
 }
 
 @utility home-page__piece-body {
@@ -74,9 +74,17 @@
 	@apply truncate text-[0.68rem] text-nezumi;
 }
 
+@utility home-page__slip-mood {
+	@apply text-[0.68rem] text-nezumi;
+}
+
+@utility home-page__slip-picks {
+	@apply list-decimal pl-4 text-sm text-ai marker:text-nezumi dark:text-shira;
+}
+
 /* the one action per product: a planed edge under the words, no arrow */
 @utility home-page__act {
-	@apply mt-4 inline-block border-b-2 border-ai pb-0.5 text-sm font-bold text-ai transition-colors hover:border-aka dark:border-shira dark:text-shira dark:hover:border-aka;
+	@apply mt-4 inline-block border-b-2 border-ai pb-0.5 text-sm font-bold text-ai transition-colors hover:border-aizome dark:border-shira dark:text-shira dark:hover:border-aizome;
 }
 
 @utility home-page__piece-state {
@@ -101,7 +109,7 @@
 
 /* small receipts beside a claim: privacy pages, socials */
 @utility home-page__proof {
-	@apply font-mono text-[0.68rem] whitespace-nowrap text-nezumi underline decoration-nezumi/40 underline-offset-4 transition-colors hover:text-aka hover:decoration-aka;
+	@apply font-mono text-[0.68rem] whitespace-nowrap text-nezumi underline decoration-nezumi/40 underline-offset-4 transition-colors hover:text-aizome hover:decoration-aizome;
 }
 
 @utility home-page__value-what {
@@ -111,7 +119,7 @@
 }
 
 @utility home-page__email {
-	@apply mt-6 inline-block border-b-2 border-ai pb-0.5 font-mono text-base text-ai transition-colors hover:border-aka dark:border-shira dark:text-shira dark:hover:border-aka;
+	@apply mt-6 inline-block border-b-2 border-ai pb-0.5 font-mono text-base text-ai transition-colors hover:border-aizome dark:border-shira dark:text-shira dark:hover:border-aizome;
 }
 
 @utility home-page__socials {

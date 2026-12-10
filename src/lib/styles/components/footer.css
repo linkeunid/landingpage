@@ -3,6 +3,17 @@
 	@apply relative z-10 mb-12 flex animate-fade-slide-down flex-col items-center [animation-delay:0.26s];
 }
 
+/* a carpenter's square mark: a plumb line meeting a short level, in the lattice's frame ink (lkmn.link has an aka brush stroke here) */
+@utility footer-note__mark {
+	@apply relative h-10 w-px;
+	background: var(--frame);
+	&::after {
+		@apply absolute bottom-0 left-0 h-px w-3;
+		content: '';
+		background: var(--frame);
+	}
+}
+
 @utility footer-note__text {
 	@apply mt-4 text-center text-sm tracking-[0.3em] text-nezumi;
 }
@@ -21,7 +32,7 @@
 }
 
 @utility footer__link {
-	@apply transition-colors hover:text-aka;
+	@apply transition-colors hover:text-aizome;
 }
 
 /* hanko-style stamp, set slightly off-square like a hand-pressed seal */

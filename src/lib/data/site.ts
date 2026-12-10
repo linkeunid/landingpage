@@ -3,8 +3,8 @@ export const site = {
 	name: 'Linkeun Mono',
 	prodHost: 'www.linkeun.com',
 	description:
-		'Linkeun Mono is the studio behind lkmn.link, the free URL shortener, and Newda, a map of anime, manga and light novels.',
-	keywords: ['Linkeun Mono', 'Linkeun', 'lkmn.link', 'url shortener', 'Newda'],
+		'Linkeun Mono is the studio behind lkmn.link, the free URL shortener, and enroa, which helps you decide what anime to watch next.',
+	keywords: ['Linkeun Mono', 'Linkeun', 'lkmn.link', 'url shortener', 'enroa'],
 	publisher: 'Linkeun Mono',
 	publisherUrl: 'https://www.linkeun.com',
 	email: 'hello@linkeun.com',

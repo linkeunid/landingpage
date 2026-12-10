@@ -13,6 +13,8 @@
 	--color-nezumi: #9a9a9a;
 	/* aka lifted in dark mode for 4.5:1 on ai */
 	--color-aka: #e35d44;
+	/* aizome lifted for the night ground */
+	--color-aizome: #7d9bd6;
 }
 
 :focus-visible {
@@ -20,12 +22,12 @@
 	outline-offset: 3px;
 }
 
-/* text selection + mobile tap flash in aka, not the browser's blue; text keeps its own color */
+/* text selection + tap flash: an aizome dye wash soaking the paper. Text keeps its own color. */
 ::selection {
-	background: color-mix(in oklab, var(--color-aka) 30%, transparent);
+	background: color-mix(in oklab, var(--color-aizome) 30%, transparent);
 }
 :root {
-	-webkit-tap-highlight-color: color-mix(in oklab, var(--color-aka) 15%, transparent);
+	-webkit-tap-highlight-color: color-mix(in oklab, var(--color-aizome) 15%, transparent);
 }
 
 /* #about / #contact links glide (= tw motion-safe:scroll-smooth on <html>) */

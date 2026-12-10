@@ -1,6 +1,6 @@
 /* bottom-right square pane; fades in after one screen of scrolling */
 @utility to-top {
-	@apply pointer-events-none chip top-auto right-6 bottom-18 w-10 translate-y-2 justify-center rounded-none opacity-0 transition-[opacity,translate,color] duration-200 hover:text-aka focus-visible:ring-2 focus-visible:ring-aka/40 focus-visible:outline-none motion-reduce:transition-none max-sm:right-4 dark:hover:text-aka;
+	@apply pointer-events-none chip top-auto right-6 bottom-18 w-10 translate-y-2 justify-center rounded-none opacity-0 transition-[opacity,translate,color] duration-200 hover:text-aizome focus-visible:ring-2 focus-visible:ring-aka/40 focus-visible:outline-none motion-reduce:transition-none max-sm:right-4 dark:hover:text-aizome;
 }
 
 @utility to-top--shown {

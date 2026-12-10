@@ -8,7 +8,7 @@
 
 {#if note}
 	<div class="footer-note">
-		<div class="brush-line"></div>
+		<div class="footer-note__mark" aria-hidden="true"></div>
 		<p class="footer-note__text">{note}</p>
 	</div>
 {/if}

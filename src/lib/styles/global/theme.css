@@ -6,7 +6,8 @@
 	--color-kon: #131b2c; /* night indigo, dark ground */
 	--color-shira: #e6e0d2; /* unbleached, dark-mode ink */
 	--color-nezumi: #6b6658;
-	--color-aka: #c23b22; /* house seal */
+	--color-aka: #c23b22; /* house seal + focus ring only */
+	--color-aizome: #3f62a8; /* aizome dye: hover + text selection (lkmn.link uses aka for these) */
 
 	--font-gothic: 'Zen Kaku Gothic New', system-ui, sans-serif;
 	--font-display: 'Zen Old Mincho', serif; /* wordmark only */

@@ -35,10 +35,6 @@
 	@apply mb-6 flex h-20 w-20 items-center justify-center rounded-full border border-ai/20 bg-washi/50 backdrop-blur-sm dark:border-shira/20 dark:bg-kon/50;
 }
 
-@utility brush-line {
-	@apply h-10 w-px bg-linear-to-b from-aka/60 to-transparent;
-}
-
 /* floating round control (to-top) */
 @utility chip {
 	@apply fixed top-6 z-50 flex h-10 items-center rounded-full border border-ai/20 bg-washi/80 text-ai backdrop-blur-sm dark:border-shira/20 dark:bg-kon/80 dark:text-shira;
@@ -65,7 +61,7 @@
 }
 
 @utility icon-btn {
-	@apply flex h-8 w-8 shrink-0 items-center justify-center text-nezumi/70 transition-colors duration-150 hover:text-aka;
+	@apply flex h-8 w-8 shrink-0 items-center justify-center text-nezumi/70 transition-colors duration-150 hover:text-aizome;
 }
 
 /* unavailable action: shown so rows keep their shape, not clickable */
@@ -74,5 +70,5 @@
 }
 
 @utility link-muted {
-	@apply inline-block font-mono text-[0.65rem] tracking-[0.3em] text-nezumi uppercase hover:text-aka;
+	@apply inline-block font-mono text-[0.65rem] tracking-[0.3em] text-nezumi uppercase hover:text-aizome;
 }

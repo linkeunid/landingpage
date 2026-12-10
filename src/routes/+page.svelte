@@ -4,7 +4,6 @@
 	import { getLocale } from '#lib/paraglide/runtime.js';
 	import { jsonLd, site } from '#lib/data/site.js';
 	import Footer from '#lib/components/layout/Footer.svelte';
-	import NewdaMap from './NewdaMap.svelte';
 	import { COPY, LINKS } from './home.js';
 
 	const t = $derived(COPY[getLocale()]);
@@ -45,13 +44,18 @@
 					<span class="home-page__piece-state">{t.lkmn.state}</span>
 				</li>
 				<li class="home-page__piece">
-					<a class="home-page__piece-name" href={LINKS.newda} rel="external">Newda</a>
+					<a class="home-page__piece-name" href={LINKS.enroa} rel="external">enroa</a>
 					<div class="home-page__piece-body">
-						<p class="home-page__piece-what">{t.newda.what}</p>
-						<NewdaMap labels={t.newda.nodes} title={t.newda.example} />
-						<a class="home-page__act" href={LINKS.newda} rel="external">{t.newda.act}</a>
+						<p class="home-page__piece-what">{t.enroa.what}</p>
+						<div class="home-page__slip" role="img" aria-label={t.enroa.example}>
+							<span class="home-page__slip-mood">{t.enroa.mood}</span>
+							<ol class="home-page__slip-picks">
+								{#each t.enroa.picks as pick (pick)}<li>{pick}</li>{/each}
+							</ol>
+						</div>
+						<a class="home-page__act" href={LINKS.enroa} rel="external">{t.enroa.act}</a>
 					</div>
-					<span class="home-page__piece-state">{t.newda.state}</span>
+					<span class="home-page__piece-state">{t.enroa.state}</span>
 				</li>
 			</ul>
 		</section>

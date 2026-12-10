@@ -5,7 +5,7 @@
 }
 
 @utility navbar__mark {
-	@apply shrink-0 font-display text-sm font-black tracking-[0.25em] text-ai transition-colors duration-150 hover:text-aka dark:text-shira dark:hover:text-aka;
+	@apply shrink-0 font-display text-sm font-black tracking-[0.25em] text-ai transition-colors duration-150 hover:text-aizome dark:text-shira dark:hover:text-aizome;
 }
 
 @utility navbar__end {

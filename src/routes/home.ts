@@ -1,28 +1,33 @@
 // Home page copy, EN + ID. Facts mirror the apps: lkmn.link (shortlink/s-app privacy page),
-// Newda (mono/mono-app privacy page). Change a fact there, change it here.
+// enroa (newda/mono-app privacy page). Change a fact there, change it here.
 const LKMN = 'https://lkmn.link';
-const NEWDA = 'https://newda.linkeun.com';
+const ENROA = 'https://enroa.moe';
 
 type Value = { h: string; p: string; proof?: { label: string; href: string } };
 
 const en = {
 	title: 'Small tools for the web',
 	description:
-		'Linkeun Mono is the studio behind lkmn.link, the free URL shortener, and Newda, a map of anime, manga and light novels.',
+		'Linkeun Mono is the studio behind lkmn.link, the free URL shortener, and enroa, which helps you decide what anime to watch next.',
 	lede: 'A small studio in Indonesia that builds quiet tools for the web.',
 	products: 'Products',
 	lkmn: {
-		what: 'Short links with visit counts and QR codes. A quick link needs no account.',
+		what: 'Short links in seconds, no account needed; they last a day. Sign in for visit counts, QR codes and links that last longer.',
 		state: 'Live',
 		act: 'Shorten a link',
 		example: 'An example short link and the address it opens'
 	},
-	newda: {
-		what: 'Anime, manga and light novels as one map: studios, staff, voice actors and the franchises that tie them together.',
-		state: 'Pre-launch',
+	enroa: {
+		what: 'Tell it how you want to feel and get a short list of anime, with the reasons each one fits.',
+		state: 'Opening soon',
 		act: 'Take a look',
-		nodes: ['Series', 'Studio', 'Voice actor', 'Franchise'],
-		example: 'A small map: a series linked to its studio, a voice actor and its franchise'
+		mood: '“something calm after a long day”',
+		picks: [
+			'slow and warm, twelve short episodes',
+			'a quiet countryside with gentle humour',
+			'a found family and no cliffhangers'
+		],
+		example: 'A mood typed in, and three picks, each with the reason it fits'
 	},
 	about: 'About',
 	prose:
@@ -30,7 +35,7 @@ const en = {
 	values: [
 		{
 			h: 'One job each',
-			p: 'lkmn.link only shortens links. Newda only maps anime, manga and light novels.'
+			p: 'lkmn.link only shortens links. enroa only helps you pick what to watch next.'
 		},
 		{
 			h: 'Keep less',
@@ -39,8 +44,7 @@ const en = {
 		},
 		{
 			h: 'No ads',
-			p: 'No ads and no trackers. Newda sets no cookies unless you sign in.',
-			proof: { label: 'Newda privacy', href: `${NEWDA}/privacy` }
+			p: 'No ads and no trackers in anything we make.'
 		}
 	] as Value[],
 	contact: 'Contact',
@@ -53,21 +57,26 @@ export const COPY: Record<'en' | 'id', typeof en> = {
 	id: {
 		title: 'Alat web sederhana',
 		description:
-			'Linkeun Mono adalah studio di balik lkmn.link, pemendek tautan gratis, dan Newda, peta anime, manga, dan novel ringan.',
+			'Linkeun Mono adalah studio di balik lkmn.link, pemendek tautan gratis, dan enroa, teman memilih anime yang mau ditonton berikutnya.',
 		lede: 'Studio kecil di Indonesia yang membuat alat web sederhana.',
 		products: 'Produk',
 		lkmn: {
-			what: 'Ubah tautan panjang menjadi pendek, lengkap dengan jumlah pengunjung dan kode QR. Tidak perlu daftar akun.',
+			what: 'Pendekkan tautan dalam hitungan detik, tanpa perlu daftar. Tautannya berlaku sehari. Kalau masuk ke akun, kamu bisa melihat jumlah pengunjung, membuat kode QR, dan menyimpan tautan lebih lama.',
 			state: 'Aktif',
 			act: 'Pendekkan tautan',
 			example: 'Contoh tautan pendek dan alamat yang dibukanya'
 		},
-		newda: {
-			what: 'Anime, manga, dan novel ringan dalam satu peta: studio, kru, pengisi suara, dan waralaba yang menghubungkannya.',
-			state: 'Belum diluncurkan',
-			act: 'Lihat Newda',
-			nodes: ['Seri', 'Studio', 'Pengisi suara', 'Waralaba'],
-			example: 'Peta kecil: sebuah seri terhubung ke studio, pengisi suara, dan waralabanya'
+		enroa: {
+			what: 'Bingung mau nonton apa? Ceritakan suasana yang kamu cari, lalu enroa memberi beberapa pilihan anime beserta alasan kenapa cocok buatmu.',
+			state: 'Segera hadir',
+			act: 'Lihat enroa',
+			mood: '“yang santai buat melepas penat”',
+			picks: [
+				'tenang dan hangat, cuma 12 episode',
+				'kehidupan desa yang lucunya pas',
+				'keluarga yang saling menjaga, tanpa akhir menggantung'
+			],
+			example: 'Contoh: suasana yang dicari, lalu tiga pilihan anime beserta alasannya'
 		},
 		about: 'Tentang',
 		prose:
@@ -75,7 +84,7 @@ export const COPY: Record<'en' | 'id', typeof en> = {
 		values: [
 			{
 				h: 'Satu alat, satu tugas',
-				p: 'lkmn.link hanya memendekkan tautan. Newda hanya memetakan anime, manga, dan novel ringan.'
+				p: 'lkmn.link hanya untuk memendekkan tautan. enroa hanya untuk membantumu memilih tontonan berikutnya.'
 			},
 			{
 				h: 'Data secukupnya',
@@ -84,8 +93,7 @@ export const COPY: Record<'en' | 'id', typeof en> = {
 			},
 			{
 				h: 'Tanpa iklan',
-				p: 'Tanpa iklan dan tanpa pelacak. Newda baru mengingatmu saat kamu masuk ke akun.',
-				proof: { label: 'Privasi Newda', href: `${NEWDA}/privacy` }
+				p: 'Semua alat buatan kami bebas iklan dan pelacak.'
 			}
 		],
 		contact: 'Kontak',
@@ -96,7 +104,7 @@ export const COPY: Record<'en' | 'id', typeof en> = {
 
 export const LINKS = {
 	lkmn: LKMN,
-	newda: NEWDA,
+	enroa: ENROA,
 	// what the slip shows: a real-looking long address, shortened
 	example: {
 		short: 'lkmn.link/launch',

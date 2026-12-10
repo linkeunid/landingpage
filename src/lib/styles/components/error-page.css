@@ -1,0 +1,36 @@
+/* error page: the home drawing's column, one misfit joint, one action */
+@utility error-page {
+	@apply relative z-10 mx-auto flex w-full max-w-5xl flex-1 animate-fade-slide-down flex-col justify-center px-[clamp(1.5rem,8vw,7rem)] pt-32 pb-20 max-sm:pt-24;
+}
+
+@utility error-page__status {
+	@apply font-mono text-sm text-nezumi;
+}
+
+@utility error-page__title {
+	@apply mt-3 max-w-[20ch] text-[clamp(1.75rem,4.5vw,2.75rem)] leading-tight font-bold text-ai dark:text-shira;
+}
+
+/* two halves of home-page__rule that don't meet: the second sits a step low and short of the first */
+@utility error-page__joint {
+	@apply mt-6 flex items-start;
+	& span {
+		@apply h-0.5 w-14 bg-ai dark:bg-shira;
+	}
+	& span + span {
+		@apply mt-1.5 ml-1;
+	}
+}
+
+@utility error-page__message {
+	@apply mt-6 max-w-[48ch] leading-[1.7] text-ai dark:text-shira;
+}
+
+@utility error-page__email {
+	@apply font-mono text-[0.9em] text-ai underline decoration-ai/30 underline-offset-4 transition-colors hover:decoration-aizome dark:text-shira dark:decoration-shira/30 dark:hover:decoration-aizome;
+}
+
+/* same planed edge as home-page__act */
+@utility error-page__act {
+	@apply mt-8 inline-block cursor-pointer self-start border-b-2 border-ai pb-0.5 text-sm font-bold text-ai transition-colors hover:border-aizome dark:border-shira dark:text-shira dark:hover:border-aizome;
+}
