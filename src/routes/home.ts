@@ -3,7 +3,9 @@
 const LKMN = 'https://lkmn.link';
 const ENROA = 'https://enroa.moe';
 
-type Value = { h: string; p: string; proof?: { label: string; href: string } };
+type Link = { label: string; href: string };
+type Pick = { title: string; why: string[] };
+type Value = { h: string; p: string; proofs?: Link[] };
 
 const en = {
 	title: 'Small tools for the web',
@@ -18,16 +20,17 @@ const en = {
 		example: 'An example short link and the address it opens'
 	},
 	enroa: {
-		what: 'Tell it how you want to feel and get a short list of anime, with the reasons each one fits.',
-		state: 'Opening soon',
-		act: 'Take a look',
-		mood: '“something calm after a long day”',
+		what: 'Tell it how you want to feel and get a short list of anime, with the reasons each one fits. A few searches a day without an account, more with a free one; a pass opens Compare, Watch plan and Group pick.',
+		state: 'Live',
+		act: 'Try mood search',
+		// enroa's own hero demo (mono-app landing/Hero.svelte)
+		mood: '“something funny and relaxing, short episodes, not sad”',
 		picks: [
-			'slow and warm, twelve short episodes',
-			'a quiet countryside with gentle humour',
-			'a found family and no cliffhangers'
-		],
-		example: 'A mood typed in, and three picks, each with the reason it fits'
+			{ title: 'Barakamon', why: ['Very funny', 'Relaxing', '12 episodes, ~24 min'] },
+			{ title: 'Non Non Biyori', why: ['Relaxing', 'Wholesome', 'Nothing sad flagged'] },
+			{ title: 'Nichijou', why: ['Very funny', 'Episodic, start anywhere'] }
+		] as Pick[],
+		example: 'A mood typed in, and three anime picks, each with why it fits'
 	},
 	about: 'About',
 	prose:
@@ -39,8 +42,11 @@ const en = {
 		},
 		{
 			h: 'Keep less',
-			p: 'lkmn.link never saves your internet address with a visit, and deletes visit records after 90 days.',
-			proof: { label: 'lkmn.link privacy', href: `${LKMN}/privacy` }
+			p: 'lkmn.link never saves your internet address with a visit, and deletes visit records after 90 days. enroa deletes signed-out search counts after 2 days.',
+			proofs: [
+				{ label: 'lkmn.link privacy', href: `${LKMN}/privacy` },
+				{ label: 'enroa privacy', href: `${ENROA}/privacy` }
+			]
 		},
 		{
 			h: 'No ads',
@@ -67,16 +73,17 @@ export const COPY: Record<'en' | 'id', typeof en> = {
 			example: 'Contoh tautan pendek dan alamat yang dibukanya'
 		},
 		enroa: {
-			what: 'Bingung mau nonton apa? Ceritakan suasana yang kamu cari, lalu enroa memberi beberapa pilihan anime beserta alasan kenapa cocok buatmu.',
-			state: 'Segera hadir',
-			act: 'Lihat enroa',
-			mood: '“yang santai buat melepas penat”',
+			what: 'Bingung mau nonton apa? Ceritakan suasana yang kamu cari, lalu enroa memberi beberapa pilihan anime beserta alasan kenapa cocok buatmu. Tanpa akun kamu dapat beberapa pencarian sehari, lebih banyak kalau punya akun gratis; dengan pass, kamu bisa pakai Compare, Watch plan, dan Group pick.',
+			state: 'Aktif',
+			act: 'Coba cari sesuai suasana',
+			mood: '“yang lucu dan santai, episodenya pendek, jangan sedih”',
 			picks: [
-				'tenang dan hangat, cuma 12 episode',
-				'kehidupan desa yang lucunya pas',
-				'keluarga yang saling menjaga, tanpa akhir menggantung'
+				{ title: 'Barakamon', why: ['Lucu banget', 'Santai', '12 episode, ~24 menit'] },
+				{ title: 'Non Non Biyori', why: ['Santai', 'Hangat', 'Tidak ada adegan sedih'] },
+				{ title: 'Nichijou', why: ['Lucu banget', 'Lepas per episode, mulai dari mana saja'] }
 			],
-			example: 'Contoh: suasana yang dicari, lalu tiga pilihan anime beserta alasannya'
+			example:
+				'Contoh: suasana yang diketik, lalu tiga pilihan anime, masing-masing dengan alasan kenapa cocok'
 		},
 		about: 'Tentang',
 		prose:
@@ -88,8 +95,11 @@ export const COPY: Record<'en' | 'id', typeof en> = {
 			},
 			{
 				h: 'Data secukupnya',
-				p: 'lkmn.link tidak pernah mencatat alamat internet perangkatmu saat tautan dibuka, dan catatan kunjungan dihapus setelah 90 hari.',
-				proof: { label: 'Privasi lkmn.link', href: `${LKMN}/privacy` }
+				p: 'lkmn.link tidak pernah mencatat alamat internet perangkatmu saat tautan dibuka, dan catatan kunjungan dihapus setelah 90 hari. enroa menghapus hitungan pencarian tanpa akun setelah 2 hari.',
+				proofs: [
+					{ label: 'Privasi lkmn.link', href: `${LKMN}/privacy` },
+					{ label: 'Privasi enroa', href: `${ENROA}/privacy` }
+				]
 			},
 			{
 				h: 'Tanpa iklan',
@@ -105,6 +115,7 @@ export const COPY: Record<'en' | 'id', typeof en> = {
 export const LINKS = {
 	lkmn: LKMN,
 	enroa: ENROA,
+	enroaDiscover: `${ENROA}/discover`,
 	// what the slip shows: a real-looking long address, shortened
 	example: {
 		short: 'lkmn.link/launch',

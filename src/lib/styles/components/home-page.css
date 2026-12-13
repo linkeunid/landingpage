@@ -82,6 +82,21 @@
 	@apply list-decimal pl-4 text-sm text-ai marker:text-nezumi dark:text-shira;
 }
 
+@utility home-page__slip-title {
+	@apply text-ai dark:text-shira;
+}
+
+/* why each pick fits: a quiet inline list under its title, commas drawn by CSS */
+@utility home-page__slip-why {
+	@apply mb-1 text-[0.68rem] text-nezumi dark:text-nezumi;
+	& li {
+		@apply inline;
+	}
+	& li:not(:last-child)::after {
+		content: ', ';
+	}
+}
+
 /* the one action per product: a planed edge under the words, no arrow */
 @utility home-page__act {
 	@apply mt-4 inline-block border-b-2 border-ai pb-0.5 text-sm font-bold text-ai transition-colors hover:border-aizome dark:border-shira dark:text-shira dark:hover:border-aizome;

@@ -50,10 +50,17 @@
 						<div class="home-page__slip" role="img" aria-label={t.enroa.example}>
 							<span class="home-page__slip-mood">{t.enroa.mood}</span>
 							<ol class="home-page__slip-picks">
-								{#each t.enroa.picks as pick (pick)}<li>{pick}</li>{/each}
+								{#each t.enroa.picks as pick (pick.title)}
+									<li>
+										<span class="home-page__slip-title">{pick.title}</span>
+										<ul class="home-page__slip-why">
+											{#each pick.why as why (why)}<li>{why}</li>{/each}
+										</ul>
+									</li>
+								{/each}
 							</ol>
 						</div>
-						<a class="home-page__act" href={LINKS.enroa} rel="external">{t.enroa.act}</a>
+						<a class="home-page__act" href={LINKS.enroaDiscover} rel="external">{t.enroa.act}</a>
 					</div>
 					<span class="home-page__piece-state">{t.enroa.state}</span>
 				</li>
@@ -69,9 +76,9 @@
 						<dt class="home-page__value-name">{v.h}</dt>
 						<dd class="home-page__value-what">
 							{v.p}
-							{#if v.proof}
-								<a class="home-page__proof" href={v.proof.href} rel="external">{v.proof.label}</a>
-							{/if}
+							{#each v.proofs ?? [] as proof (proof.href)}
+								<a class="home-page__proof" href={proof.href} rel="external">{proof.label}</a>
+							{/each}
 						</dd>
 					{/each}
 				</dl>
